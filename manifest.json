@@ -1,0 +1,14 @@
+{
+  "name": "HAMRO Beverage",
+  "short_name": "HAMRO",
+  "description": "Premium beverages delivered across Kathmandu Valley. 18+ only.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F2",
+  "theme_color": "#103B2A",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
